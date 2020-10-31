@@ -1,5 +1,7 @@
 ### AWS Elastic Beanstalk
 
+Sélectionner une région où créer votre instance d'Elastic BeanStalk. Les avantages des régions c'est que ça permet d'avoir de meilleur connexion selon les régions et aussi d'avoir un sauvegarde dans le cas où le serveur d'une région en particulier tombe en panne.
+
 Créer un environnement vide afin de déposer notre application
 
 Le statut de nôtre environnement devrait être vert en « **Santé** »
