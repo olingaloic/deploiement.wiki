@@ -16,3 +16,5 @@ Dans le menu dropdown action nous avons les options suivants :
 **ATTENTION :** Il faut arrêter l'environnement lorsqu'on ne l'utilise plus, sinon si on dépasse l'utilisation gratuit, nous allons être chargé de l'argent!
 
 **Source :** https://aws.amazon.com/fr/elasticbeanstalk/
+
+EC2 (Elastic Compute Cloud 2) : Web service afin d'obtenir des ressources virtuel dans le cloud qui permet la gestion de mémoire, de cpu et de capacité de réseau. 
