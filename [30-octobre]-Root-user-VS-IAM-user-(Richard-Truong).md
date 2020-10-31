@@ -8,4 +8,6 @@ Il est fortement recommandé d'utilisé un IAM user pour nos activités même po
 
 Il faut aller dans la **Console** de AWS par la suite **Services** et de taper **IAM** ce qui va nous permettre de créer des usagers AWS, les assignés à des groupes et les assignés des permissions.
 
-AWS va générer automatiquement un lien unique pour se connecter en tant que IAM user au lieu de Root.
+AWS va générer automatiquement un lien unique pour se connecter en tant que IAM user au lieu de Root user.
+
+**Source :** https://docs.aws.amazon.com/general/latest/gr/root-vs-iam.html
