@@ -2,6 +2,10 @@
 
 Créer un environnement vide afin de déposer notre application
 
+Le statut de nôtre environnement devrait être vert en « **Santé** »
+
+Nous avons aussi l'option au milieu de « **chargé et déployer** » notre fichier jar de notre application java.
+
 Dans le menu dropdown action nous avons les options suivants : 
 * Redémarrer le serveur
 * Reconstruire l'environnement
