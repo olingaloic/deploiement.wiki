@@ -19,4 +19,6 @@ Dans le menu dropdown action nous avons les options suivants :
 
 EC2 (Elastic Compute Cloud 2) : Web service afin d'obtenir des ressources virtuel dans le cloud qui permet la gestion de mémoire, de cpu et de capacité de réseau. 
 
-Puisque nous sommes en tant que IAM user nous n'avons pas le droit de voir la facturation et puisqu'il est recommandé d'utilisé un IAM user au lieu du ROOT user nous devons donner la permissions au IAM user de voir la facturation du compte.
+Puisque nous sommes en tant que IAM user nous n'avons pas le droit de voir la facturation et puisqu'il est recommandé d'utilisé un IAM user au lieu du ROOT user nous devons donner la permissions au IAM user de voir la facturation du compte. 
+
+La réflexion par défaut c'est de laisser rouler l'application du serveur en tout temps. Cependant, en tant qu'utilisateur gratuit, il faut absolument désactiver les ressources non utilisé afin de maximiser le compte gratuit.
