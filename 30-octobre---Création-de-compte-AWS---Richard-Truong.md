@@ -1,0 +1,12 @@
+### Création de compte Amazon (Gratuit/Personnel)
+Lien (Créer un compte AWS) : https://aws.amazon.com/fr/
+
+### Prérequis : 
+* Une carte valide débit ou crédit.
+
+### Étapes : 
+
+* Cliquer sur créer un compte;
+* Remplissez les champs demandés;
+* Entrez votre carte de débit/crédit; 
+* Sélectionner plan basique (Gratuit);
