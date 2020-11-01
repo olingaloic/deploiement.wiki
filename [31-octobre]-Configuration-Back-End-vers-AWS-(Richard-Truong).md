@@ -1,6 +1,6 @@
 ### Configuration Back End vers AWS 
 
-Build un fichier jar de l'application Spring Boot
+**Build un fichier jar de l'application Spring Boot**
 
 **Bloquant :** mvn clean package **Fatal error compiling: invalid target release: 11 -> [Help 1]**
 
@@ -13,4 +13,8 @@ Build un fichier jar de l'application Spring Boot
 
 Dans le terminal d'Intellij tapper la command **mvn clean package** pour générer le fichier jar.
 
+### Déployer sur Elastic BeanStalk
+
 Dans amazon Elastic BeanStalk il faut cliquer sur le button **charger et déployer** et sélectionner notre fichier jar. Après quand Elastic BeanStalk à terminer de déployer notre application de notre back end si on clique sur l'url ça nous mène à une page erreur 404, c'est normal il faut simplement mettre nos endpoints (mapping) à la fin de l'url.
+
+**Source :** https://aws.amazon.com/fr/blogs/devops/deploying-a-spring-boot-application-on-aws-using-aws-elastic-beanstalk/
