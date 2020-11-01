@@ -2,7 +2,7 @@
 
 **Build un fichier jar de l'application Spring Boot**
 
-**Bloquant :** mvn clean package **Fatal error compiling: invalid target release: 11 -> [Help 1]**
+### Bloquant : mvn clean package Fatal error compiling: invalid target release: 11 -> [Help 1]
 
 **Solution :** 
 * Étape 1) Installez JDK et ajoutez la variable d'environnement «JAVA_HOME»
