@@ -15,7 +15,7 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 
 
 ### **Bloquant :** Page blanche (Failed to load resource 404)
-**Solution :** Importer le fichier static manquant
+**Solution :** Importer le fichier static manquant (31 octobre)
 
 ### **Bloquant :** from origin has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. (404)
-**Solution :** Annotation CrossOrigin dans le backend de Spring Boot
+**Solution :** Annotation CrossOrigin dans le backend de Spring Boot (1 novembre)
