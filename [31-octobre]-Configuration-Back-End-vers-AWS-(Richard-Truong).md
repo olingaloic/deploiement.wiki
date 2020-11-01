@@ -1,6 +1,8 @@
 ### Configuration Back End vers AWS 
 
-**Build un fichier jar de l'application Spring Boot**
+### Build un fichier jar de l'application Spring Boot
+
+Dans le terminal d'Intellij taper la command **mvn clean package** pour générer le fichier jar.
 
 ### Bloquant : mvn clean package Fatal error compiling: invalid target release: 11 -> [Help 1]
 
@@ -10,8 +12,6 @@
 * Étape 3) Incluez le répertoire dans la variable «PATH»
 
 **Source :** https://keepgrowing.in/tools/debugging-the-fatal-error-compiling-invalid-target-release-11-issue-how-to-switch-your-development-environment-and-intellij-settings-to-java-11/
-
-Dans le terminal d'Intellij tapper la command **mvn clean package** pour générer le fichier jar.
 
 ### Déployer sur Elastic BeanStalk
 
