@@ -10,4 +10,6 @@ Il faut aller dans la **Console** de AWS par la suite **Services** et de taper *
 
 AWS va générer automatiquement un lien unique pour se connecter en tant que IAM user au lieu de Root user.
 
+Création des IAM users **oinlgamedjoloic_dev** et **truongrichard_dev**.
+
 **Source :** https://docs.aws.amazon.com/general/latest/gr/root-vs-iam.html
