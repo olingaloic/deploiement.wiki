@@ -14,4 +14,8 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 * Charger les fichiers générer dans le compartiment (Bucket);
 
 
-### **Bloquant :** Page blanche (404)
+### **Bloquant :** Page blanche (Failed to load resource 404)
+**Solution :** importer le fichier static
+
+### **Bloquant :** CORS (Failed to load resource 404)
+**Solution :** ???
