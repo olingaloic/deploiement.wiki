@@ -13,4 +13,5 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 * Dans le terminal de notre React app taper **npm run build**;
 * Charger les fichiers générer dans le compartiment (Bucket);
 
-**Bloquant :** Page blanche...
+
+### **Bloquant :** Page blanche (404)
