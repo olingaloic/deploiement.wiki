@@ -17,5 +17,5 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 ### **Bloquant :** Page blanche (Failed to load resource 404)
 **Solution :** importer le fichier static
 
-### **Bloquant :** CORS (Failed to load resource 404)
+### **Bloquant :** from origin has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. (404)
 **Solution :** ???
