@@ -20,4 +20,5 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 ### **Bloquant :** from origin has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. (404)
 **Solution :** Annotation CrossOrigin dans le backend de Spring Boot (1 novembre)
 
+### Déployer une application REACT dans AWS S3
 **Source :** https://medium.com/serverlessguru/deploy-reactjs-app-with-s3-static-hosting-f640cb49d7e6
