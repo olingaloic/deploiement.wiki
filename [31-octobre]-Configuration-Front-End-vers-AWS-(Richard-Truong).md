@@ -6,4 +6,7 @@ Par défaut, Elastic BeanStalk configure le port à 5000. Nous pouvons le change
 
 Une configuration comme celle-ci fonctionne de la même manière dans une configuration AWS Elastic Beanstalk. Pour le faire nous pouvons déployer Spring Boot fichier Jar sur AWS Beanstalk, puis exécuter une build npm pour créer votre application React et la déployer sur AWS S3. Cependant, il faut modifier certains paramètres de l'application pour pointer vers le bon serveur (Beanstalk).
 
-...
+## **Étapes :**
+* Il faut aller dans **S3** dans **Services**;
+* Créer un compartiment (Bucket);
+* ...
