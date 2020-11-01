@@ -10,3 +10,5 @@ Lien (Créer un compte AWS) : https://aws.amazon.com/fr/
 * Remplissez les champs demandés;
 * Entrez votre carte de débit/crédit; 
 * Sélectionner plan basique (Gratuit);
+
+### Bloquant : aucun
