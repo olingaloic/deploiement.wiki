@@ -13,4 +13,4 @@ Build un fichier jar de l'application Spring Boot
 
 Dans le terminal d'Intellij tapper la command **mvn clean package** pour générer le fichier jar.
 
-Dans amazon Elastic BeanStlack il faut cliquer sur le button **charger et déployer** et sélectionner notre fichier jar.
+Dans amazon Elastic BeanStalk il faut cliquer sur le button **charger et déployer** et sélectionner notre fichier jar. Après quand Elastic BeanStalk à terminer de déployer notre application de notre back end si on clique sur l'url ça nous mène à une page erreur 404, c'est normal il faut simplement mettre nos endpoints (mapping) à la fin de l'url.
