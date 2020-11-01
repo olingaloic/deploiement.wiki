@@ -1,5 +1,9 @@
 ### Configuration Front End vers AWS
 
-Par défaut, Elastic BeanStalk configure le port à 5000. Nous pouvons le changer dans la configuration d'Elastic Beanstalk, mais n'importe configuration dans Elastic Beanstalk va nous sortir du compte gratuit.
+Par défaut, Elastic BeanStalk configure le port à 5000. Nous pouvons le changer dans la configuration d'Elastic Beanstalk, mais n'importe configuration dans Elastic Beanstalk va nous sortir du compte gratuit. Afin de tester localement dans notre machine il faut donc changer notre port dans notre react app vers 5000.
+
+À date, j'essaie le développement local avec Spring Boot et React où je lance sur http://localhost:5000 pour le serveur Spring, puis je lance npm start sur http://localhost:3000 pour le client React. Je sais que React est le composant frontal avec lequel les clients vont parler, puis Spring sera ce avec quoi React interagit pour les opérations back end.
+
+Une configuration comme celle-ci fonctionne de la même manière dans une configuration AWS Elastic Beanstalk. Pour le faire nous pouvons déployer Spring Boot fichier Jar sur AWS Beanstalk, puis exécuter une build npm pour créer votre application React et la déployer sur AWS S3. Cependant, il faut modifier certains paramètres de l'application pour pointer vers le bon serveur (Beanstalk).
 
 ...
