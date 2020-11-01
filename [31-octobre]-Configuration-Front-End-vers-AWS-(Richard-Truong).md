@@ -9,4 +9,5 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 ## **Étapes :**
 * Il faut aller dans **S3** dans **Services**;
 * Créer un compartiment (Bucket);
-* ...
+* Décocher **Bloquer tous les accès publics**;
+*...
