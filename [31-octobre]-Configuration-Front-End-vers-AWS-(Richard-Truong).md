@@ -16,6 +16,7 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 * Décocher **Bloquer tous les accès publics**;
 * Dans le terminal de notre React app taper **npm run build**;
 * Charger les fichiers générer dans le compartiment (Bucket);
+* Sélectionner l'hébergement de site Web statique sur l'onglet Propriétés, entrez index.html pour le document d'index;
 
 **Source :** https://medium.com/serverlessguru/deploy-reactjs-app-with-s3-static-hosting-f640cb49d7e6
 
