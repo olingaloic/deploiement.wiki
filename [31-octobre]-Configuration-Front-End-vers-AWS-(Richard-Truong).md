@@ -10,4 +10,5 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 * Il faut aller dans **S3** dans **Services**;
 * Créer un compartiment (Bucket);
 * Décocher **Bloquer tous les accès publics**;
-*...
+* Dans le terminal de notre React app taper **npm run build**;
+* Charger les fichiers générer dans le compartiment (Bucket);
