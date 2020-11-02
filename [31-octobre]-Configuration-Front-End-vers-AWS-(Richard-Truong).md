@@ -18,7 +18,7 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 * Charger les fichiers générer dans le compartiment (Bucket);
 * Sélectionner l'hébergement de site Web statique dans **Propriétés**, entrez **index.html** pour le document d'index;
 
-**Source :** https://medium.com/serverlessguru/deploy-reactjs-app-with-s3-static-hosting-f640cb49d7e6
+**Source :** [Medium - React app sur AWS S3](https://medium.com/serverlessguru/deploy-reactjs-app-with-s3-static-hosting-f640cb49d7e6)
 
 ### **Bloquant :** Page blanche (Failed to load resource 404)
 **Solution :** Importer le fichier static manquant (31 octobre)
@@ -26,4 +26,4 @@ Une configuration comme celle-ci fonctionne de la même manière dans une config
 ### **Bloquant :** from origin has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. (404)
 **Solution :** Annotation CrossOrigin dans le backend de Spring Boot (1 novembre)
 
-**Source :** https://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html
+**Source :** [Cross-origin resource sharing (CORS)](https://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html)
