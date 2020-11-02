@@ -1,0 +1,12 @@
+**Wiki**
+
+* [Home](https://github.com/olingaloic/deploiement/wiki)
+
+**Semaine 1**
+
+* [[29 octobre] Création de compte AWS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B29-octobre%5D-Cr%C3%A9ation-de-compte-AWS-(Richard-Truong))
+* [[30 octobre] Root user VS IAM user (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B30-octobre%5D-Root-user-VS-IAM-user-(Richard-Truong))
+* [[31 octobre] AWS Elastic Beanstalk (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B31-octobre%5D-AWS-Elastic-Beanstalk-(Richard-Truong))
+* [[31 octobre] Configuration Back End vers AWS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B31-octobre%5D-Configuration-Back-End-vers-AWS-(Richard-Truong))
+* [[31 octobre] Configuration Front End vers AWS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B31-octobre%5D-Configuration-Front-End-vers-AWS-(Richard-Truong))
+* [Bilan de la semaine 1 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-1-(Loic-Olinga))
