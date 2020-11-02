@@ -19,6 +19,6 @@ Puisque nous sommes en tant que IAM user nous n'avons pas le droit de voir la fa
 
 La réflexion par défaut c'est de laisser rouler l'application du serveur en tout temps. Cependant, en tant qu'utilisateur gratuit, il faut absolument désactiver les ressources non utilisé afin de maximiser le compte gratuit.
 
-**Source :** https://aws.amazon.com/fr/elasticbeanstalk/
+**Source :** [Documentation AWS - Elastic BeanStalk](https://aws.amazon.com/fr/elasticbeanstalk/)
 
 ### Bloquant : aucun
