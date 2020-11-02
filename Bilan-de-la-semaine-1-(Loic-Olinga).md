@@ -1,8 +1,8 @@
-### Creation de compte AWS rapide et gratuit ### 
+### Creation de compte AWS rapide et gratuit [29 octobre] 
 
 [Lien pour ouvrir le compte AWS](https://aws.amazon.com/fr/)
 
-### Root vs IAM ### 
+### Root vs IAM [30 octobre]
 
 Le user root a un accès total aux ressources. Il est le seul a pouvoir fermer un compte IAM.
 
@@ -13,7 +13,7 @@ Les IAM users _olingamedjoloic_dev_ (Loic) et _truongrichard_dev_ (Richard) sont
 
 Source : [documentation AWS](https://docs.aws.amazon.com/general/latest/gr/root-vs-iam.html)
 
-### AWS Elastic Beanstalk ### 
+### AWS Elastic Beanstalk [31 octobre]
 
 AWS Elastic Beanstalk est un service que l'on utilise pour déployer et mettre à l'échelle des applications et services Web développés en Java, .NET, PHP, Node.js, Python, Ruby, Go et Docker sur des serveurs comme Apache, Nginx, Passenger et IIS. Ce que l'on s’apprête a déployer est notre application de Projet Intégré, une application utilisant Spring Boot (Java) et React. Elle tourne sur un serveur Tomcat.  
 
@@ -23,12 +23,12 @@ C'est ici que l'on televerse le jar java et que l'on déploie. C'est ici que l'o
 
 Source : [documentation AWS](https://aws.amazon.com/fr/elasticbeanstalk/)
 
-### Deploiement du backend ###
+### Deploiement du backend [31 octobre]
 
 1. Il s'agissait de generer un fichier .jar de notre application de Projet Integre 
 2. Ensuite, charger et le deployer sur AWS Elastic Beanstalk
 
-### Deploiement du frontend ###
+### Deploiement du frontend [31 octobre]
 
 1. Changer le port de l'application React du port 3000 au port 5000
 2. Deployer sur AWS S3 (npm build)
