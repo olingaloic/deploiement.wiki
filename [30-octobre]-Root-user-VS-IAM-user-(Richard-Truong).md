@@ -12,6 +12,5 @@ AWS va générer automatiquement un lien unique pour se connecter en tant que IA
 
 Création des IAM users **oinlgamedjoloic_dev** et **truongrichard_dev** et assigné dans le groupe **devteam**. 
 
-**Source :** https://docs.aws.amazon.com/general/latest/gr/root-vs-iam.html
-
+**Source :** [Documentation AWS - ROOT vs IAM](https://docs.aws.amazon.com/general/latest/gr/root-vs-iam.html)
 ### Bloquant : aucun
