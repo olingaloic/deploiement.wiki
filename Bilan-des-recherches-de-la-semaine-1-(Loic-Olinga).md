@@ -32,6 +32,17 @@ Source : [documentation AWS](https://aws.amazon.com/fr/elasticbeanstalk/)
 
 1. Changer le port de l'application React du port 3000 au port 5000
 2. Deployer sur AWS S3 (npm build)
+   
+    * Ajouter l'annotation CrossOrigin au dessus des controlleurs du backend en mettant l'url du front end (application React) et redeployer le backend
+    * Il faut aller dans S3 dans Services
+    * Créer un compartiment (Bucket)
+    * Décocher "Bloquer tous les accès publics"
+    * Dans le terminal de notre application react, taper npm run build
+    * Charger les fichiers générer dans le compartiment (Bucket)
+    * Sélectionner l'hébergement de site Web statique dans Propriétés, entrez index.html pour le document d'index
+
+
+
 
 
 
