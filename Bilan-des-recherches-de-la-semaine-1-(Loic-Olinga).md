@@ -17,12 +17,21 @@ Source : [documentation AWS](https://docs.aws.amazon.com/general/latest/gr/root-
 
 AWS Elastic Beanstalk est un service que l'on utilise pour déployer et mettre à l'échelle des applications et services Web développés en Java, .NET, PHP, Node.js, Python, Ruby, Go et Docker sur des serveurs comme Apache, Nginx, Passenger et IIS. Ce que l'on s’apprête a déployer est notre application de Projet Intégré, une application utilisant Spring Boot (Java) et React. Elle tourne sur un serveur Tomcat.  
 
-Créer une instance Beanstalk selon la région présente deux avantages. Le premier est de pouvoir indiquer la région du monde dans laquelle on se trouve afin de profiter du serveur se situant dans celle-ci ainsi que de sa connexion. Le second avantage est que cela permet d'avoir une sauvegarde lorsque le serveur tombe en panne.
+Créer une instance AWS Elastic Beanstalk selon la région présente deux avantages. Le premier est de pouvoir indiquer la région du monde dans laquelle on se trouve afin de profiter du serveur se situant dans celle-ci ainsi que de sa connexion. Le second avantage est que cela permet d'avoir une sauvegarde lorsque le serveur tombe en panne.
 
 C'est ici que l'on televerse le jar java et que l'on déploie. C'est ici que l'on voit si l'environnement est en santé, que l'on peut le reconstruire ou l’arrêter.  
 
 Source : [documentation AWS](https://aws.amazon.com/fr/elasticbeanstalk/)
 
+### Deploiement du backend ###
+
+1. Il s'agissait de generer un fichier .jar de notre application de Projet Integre 
+2. Ensuite, charger et le deployer sur AWS Elastic Beanstalk
+
+### Deploiement du frontend ###
+
+1. Changer le port de l'application React du port 3000 au port 5000
+2. Deployer sur AWS S3 (npm build)
 
 
 
