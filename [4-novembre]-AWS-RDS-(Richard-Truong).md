@@ -27,4 +27,4 @@ La règle **0.0/0** sur le trafic **entrant** signifie que n'importe qui de n'im
 
 **Source :** [Protocole IP 0.0/0](https://stackoverflow.com/questions/44234374/aws-what-does-0-0-0-0-0-and-0-mean)
 
-### Bloquant : Aucun
+### Bloquant : MySQL erreur de syntax - mots réservé
