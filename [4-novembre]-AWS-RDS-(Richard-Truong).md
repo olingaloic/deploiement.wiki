@@ -27,7 +27,7 @@ Pour le but du test je voulais trouver une façon de permettre à tout le monde 
 
 **Source :** [Protocole IP 0.0/0](https://stackoverflow.com/questions/44234374/aws-what-does-0-0-0-0-0-and-0-mean)
 
-### Bloquant : MySQL erreur de syntax et champ unique tors gros
+### Bloquant : MySQL erreur de syntax et champ unique trop gros
 
 **Solution :** Changer le variable "**desc**" vers "**role**" car c'est un mot réservé et changer la taille de la colonne de "**email**" de 255 à 200. (5 novembre)
 
