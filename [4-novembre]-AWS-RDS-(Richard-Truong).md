@@ -15,4 +15,10 @@ Amazon Relational Database Service (RDS)
 
 **Source :** [AWS - RDS](https://aws.amazon.com/fr/rds/)¸
 
+**Règles entrants :**
+
+La règle **0.0/0** sur le trafic **entrant** signifie que n'importe qui de n'importe où peut se connecter via le port spécifié. Le trafic local signifie au sein du même sous-réseau. Si une destination est locale, elle ira directement à la destination.
+
+**Source :** [Protocole IP 0.0/0](https://stackoverflow.com/questions/44234374/aws-what-does-0-0-0-0-0-and-0-mean)
+
 ### Bloquant : Aucun
