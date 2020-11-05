@@ -3,6 +3,8 @@
 Amazon Relational Database Service (RDS) 
 
 **Étapes :**
+* Taper RDS dans la console de AWS;
+* Créer une base de données MySQL dans AWS;
 * Ajouter l'import **mysql-connnector** dans le pom.xml;
 * Créer un instance RDS de type MySQL dans AWS;
 * Changer l'url du **spring.datasource.url=jdbc:h2:mem:testdb**
