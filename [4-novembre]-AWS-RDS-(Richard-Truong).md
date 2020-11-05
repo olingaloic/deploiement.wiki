@@ -27,4 +27,6 @@ La règle **0.0/0** sur le trafic **entrant** signifie que n'importe qui de n'im
 
 **Source :** [Protocole IP 0.0/0](https://stackoverflow.com/questions/44234374/aws-what-does-0-0-0-0-0-and-0-mean)
 
-### Bloquant : MySQL erreur de syntax - mots réservé
+### Bloquant : MySQL erreur de syntax - mots réservé et champ unique tors gros
+
+**Solution :** Changer le variable "**desc**" vers "**role**" et changer la taille de la colonne de "**email**" de 255 à 200.
