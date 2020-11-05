@@ -10,3 +10,6 @@
 * [[31 octobre] Configuration Back End vers AWS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B31-octobre%5D-Configuration-Back-End-vers-AWS-(Richard-Truong))
 * [[31 octobre] Configuration Front End vers AWS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B31-octobre%5D-Configuration-Front-End-vers-AWS-(Richard-Truong))
 * [Bilan de la semaine 1 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-1-(Loic-Olinga))
+
+**Semaine 2**
+* [[4 novembre] AWS RDS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B4-novembre%5D-AWS-RDS-(Richard-Truong))
