@@ -1,7 +1,14 @@
 ### Spring boot + MySQL sur AWS avec RDS ()
 
 Amazon Relational Database Service (RDS) 
-...
+
+**Étapes :**
+* Ajouter l'import **mysql-connnector** dans le pom.xml;
+* Créer un instance RDS de type MySQL dans AWS;
+* Changer l'url du **spring.datasource.url=jdbc:h2:mem:testdb**
+* Supprimer **spring.datasource.driverClassName=org.h2.Driver** dans application.properties;
+* Regénérer le fichier jar du projet spring boot;
+* Charger et déployer le fichier jar dans l'instance d'Elastic BeanStalk;
 
 **Source :** [AWS - RDS](https://aws.amazon.com/fr/rds/)¸
 
