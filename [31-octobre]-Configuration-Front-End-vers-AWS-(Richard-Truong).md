@@ -2,7 +2,7 @@
 
 ### Tester sur machine local
 
-Par défaut, Elastic BeanStalk configure le port à 5000. Nous pouvons le changer dans la configuration d'Elastic Beanstalk, mais n'importe configuration dans Elastic Beanstalk va nous sortir du compte gratuit. Afin de tester localement dans notre machine il faut donc changer notre port dans notre react app vers 5000.
+Par défaut, Elastic BeanStalk configure le port à **5000**. Nous pouvons le changer dans la configuration d'Elastic Beanstalk, mais n'importe configuration dans Elastic Beanstalk va nous sortir du compte gratuit. Afin de tester localement dans notre machine il faut donc changer notre port dans notre react app vers **5000**.
 
 ### Déployer une application REACT dans AWS S3
 
