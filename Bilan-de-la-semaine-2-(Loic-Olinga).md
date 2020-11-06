@@ -25,3 +25,27 @@ Le petit problème que l'on a eu sur ce redéploiement c'est que l'instance c'es
 
 Source : [tutoriel sur la création de base de données MySQL via RDS](https://www.youtube.com/watch?v=Tbf7F42tcBw)
 
+
+
+### Configuration de CloudTrail + Athena [5 novembre]
+
+
+
+Configuration de CloudTrail et Athena pour voir qui emet des requetes sur notre instance de React (S3)
+
+**Cloudtrail**
+
+Fait par Richard
+
+**Athena** 
+
+1. Sur la console S3 copier le lien du bucket de l'application React : "s3://reactveilledeploiementaws/AWSLogs/588212429970/"
+2. Sur l'editeur de requete, taper "CREATE DATABASE s3_cloudtrail_events_db" pour creer la base de donnees 
+3. Puis creer la table "s3_cloudtrail_events_db.veilledeploiement_table" ou on va stocker les requetes qui ont ete emises sur l'instance
+4. Cliquer sur Options et changer la localisation des resultats de requete pour notre bucket : "s3://reactveilledeploiementaws/AWSLogs/588212429970/" 
+5. Creer la table s3_cloudtrail_events_db.veilledeploiement_table en changeant la location a notre bucket (LOCATION 's3://reactveilledeploiementaws/AWSLogs/588212429970/';)
+
+Pour faire des recherches sur la table, on peut entrer la requete suivante par exemple : 
+SELECT * FROM s3_cloudtrail_events_db.veilledeploiement_table
+WHERE eventsource='s3.amazonaws.com'
+LIMIT 10;
