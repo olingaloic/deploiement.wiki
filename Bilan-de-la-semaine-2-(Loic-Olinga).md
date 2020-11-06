@@ -23,7 +23,7 @@ Le petit problème que l'on a eu sur ce redéploiement c'est que l'instance c'es
 5. Regénérer le fichier jar du projet spring boot (via les commandes mvn)
 6. Charger et déployer le fichier jar dans l'instance d'Elastic BeanStalk
 
-Source : [tutoriel sur la création de base de données MySQL via RDS](https://www.youtube.com/watch?v=Tbf7F42tcBw)
+Source : [Tutoriel sur la création de base de données MySQL via RDS](https://www.youtube.com/watch?v=Tbf7F42tcBw)
 
 
 
