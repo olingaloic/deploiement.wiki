@@ -15,3 +15,8 @@
 * [[4 novembre] AWS RDS (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B4-novembre%5D-AWS-RDS-(Richard-Truong))
 * [[5 novembre] AWS - Surveillance CloudTrail (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/%5B5-novembre%5D-AWS---Surveillance-avec-CloudTrail-(Richard-Truong))
 * [Bilan de la semaine 2 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-2-(Loic-Olinga))
+
+
+**Semaine 3**
+
+* * [Bilan de la semaine 3 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-3-(Loic-Olinga))
