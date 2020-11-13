@@ -1,4 +1,4 @@
-### Recherche Google Cloud [12 novembre]
+### Recherches Google Cloud et deploiement du backend [12 novembre]
 
 1. Ouvrir un compte Google Cloud avec son compte Google
 
