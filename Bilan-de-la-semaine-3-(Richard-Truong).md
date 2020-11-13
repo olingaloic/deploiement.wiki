@@ -19,6 +19,26 @@ Bloquant : Difficulté à s'adapter avec l'interface de Google.
 Suivre un des exercices sur **CodeLab** afin de déployer une application Spring Boot sur GCP (Google Cloud Platform). Reprendre les mêmes étapes afin de déployer le backend de notre Sprint 3 du projet intégré.
 
 Étapes : 
+* Ajout dans pom.xml;
+
+`<plugin>
+        <groupId>com.google.cloud.tools</groupId>
+        <artifactId>appengine-maven-plugin</artifactId>
+        <version>2.1.0</version>
+        <configuration>
+          <version>1</version>
+          <projectId>GCLOUD_CONFIG</projectId>
+        </configuration>
+      </plugin>
+`
+* mkdir -p src/main/appengine/;
+* touch src/main/appengine/app.yaml;
+
+`
+runtime: java11
+instance_class: F4
+`
+
 * git clone -b google https://github.com/olingaloic/deploiement.git;
 * cd deploiement;
 * mvn clean package;
