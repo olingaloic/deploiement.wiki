@@ -27,7 +27,7 @@ Nous avons réussi à déployer le backend de notre application avec Spring Boot
 
 Source : [Déployer une application React dans Google Cloud Platfrom](https://medium.com/javascript-in-plain-english/quickly-deploy-your-react-app-on-googles-app-engine-6bb97480cc9c)
 
-**Difficultés :**
+**Bloquants :**
 
 * La documentation pour connecter React au backend Spring Boot est difficile à trouver ce qui à nécessité beaucoup d'essais et erreurs.
 * La fatigue provenant du sprint du projet intégré et un tp en cpp a eu un impact sur notre temps consacré au travail.
