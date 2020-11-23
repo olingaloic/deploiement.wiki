@@ -1,4 +1,4 @@
-### Création de compte Azure (Gratuit/Personnel)
+### Création de compte Azure (Gratuit/Personnel) (23 nomvembre 2020)
 Lien (Créer un compte Azure) : https://azure.microsoft.com/en-ca/
 
 ### Prérequis : 
