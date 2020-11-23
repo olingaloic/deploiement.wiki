@@ -26,3 +26,5 @@
 
 * [Bilan de la semaine 4 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-4-(Loic-Olinga))
 * [Bilan de la semaine 4 (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-4-(Richard-Truong))
+
+**Semaine 5 (Azure)**
