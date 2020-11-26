@@ -15,11 +15,108 @@ Afin de commencer sur Azure, il faut avoir accès au portal d'azure (https://por
 ### Bloquant : aucun
 
 ### Création de Azure Web App (23 novembre 2020)
-https://portal.azure.com
-Scale up
-logs (Log stream)
-IAM
-Optimisation des coûts features + memory = cost
-Billing alert / monitor
 
-### Déployer Spring Boot sur Azure Web App (23 novembre 2020)
+Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud avec AWS et GCP, elle offre une centaines de services ce qui peut devenir difficile à savoir par où commencer c'est pour cette raison que j'ai décidé de prendre Azure Web App elle nous permet de déployer facilement divers application sur le cloud relativement facilement.
+
+### Étapes : 
+
+* Aller sur https://portal.azure.com;
+* Cliquer sur **créer une ressource**;
+* Entrer dans le champ **web app**;
+* Cliquer sur **Créer**;
+* Créer un **Groupe de ressources** dans notre cas nous avons un frontend et un backend alors ça permet de regrouper les deux dans le même groupe de ressource (first-azure-application);
+* Sélectionner la **Pile d'exécution** à Java 11 et Java SE, avec Java SE seulement l'environnement de Linux est supporté;
+* Sélectionner la région **West Europe**; 
+* Choisir le B1 dans le **Plan App Service** qui nous convient le plus;
+* Cliquer sur le bouton **Vérifier et créer**;
+* Copier le lien de l'application démo déployer;
+
+Variable d'environnement dans configuration
+Scale up permet de changer la capacité de la mémoire de notre machine
+logs (Log stream) par défaut désactiver il faut l'activité dans les options App Service Logs
+IAM
+
+**Gestion des coûts :**
+
+En générale l'optimisation des coûts consiste principalement les capabilités (features) + capacité (memory) = coût augmentant donc il est essentiel de choisir le bon plan de service qui nous convient. De plus, la région peut avoir un effet sur le coûts et les services disponible. Quand nous avons terminer nos testes ils faut fermer nos instances qui roule en arrière plan car la facturation se fait même lorsqu'aucun ressource est utiliser alors afin de minimiser les coûts grâce au Groupe de ressources se processus se fait très rapidement. Généralement, il est idéal de regarder la consommation de nos ressource quotidiennement en raison que notre application roule de façon continue. C'est dans la section abonnement qu'on voit toute nos ressources. Notre essaie gratuit avec crédit dure seulement 30 jours alors idéalement de laisser un buffer de 5 à 10 jours avant de tout. supprimer.
+
+Budgets alerts courriel
+
+Advance tools
+Kudu console ?
+logs ssh
+Peu importe on déploie un fichier .jar ou un fichier .war en réalité on déploie un docker container
+
+### Déployer Spring Boot sur Azure Web App (25 novembre 2020)
+
+### Étapes : 
+
+* Importer le projet sur le GitHub dans la branche **azure**;
+* Configurer le azure plugins dans le pom.xml de maven;
+
+			<plugin>
+				<groupId>com.microsoft.azure</groupId>
+				<artifactId>azure-webapp-maven-plugin</artifactId>
+				<version>1.7.0</version>
+			</plugin>
+* Rouler la config de maven azure dans le git bash et entrer la commande **mvn azure-webapp:config**;
+* Sélectionner l'option 1 pour Linux et Java 11 et confirmer votre choix avec Y pour sauvegarder la configuration dans le pom.xml;
+         
+         <configuration>
+          <schemaVersion>V2</schemaVersion>
+          <resourceGroup>EQ1-420-565-1606362108213-rg</resourceGroup>
+          <appName>EQ1-420-565-1606362108213</appName>
+          <pricingTier>P1v2</pricingTier>
+          <region>westeurope</region>
+          <runtime>
+            <os>linux</os>
+            <javaVersion>java11</javaVersion>
+            <webContainer>java11</webContainer>
+          </runtime>
+          <deployment>
+            <resources>
+              <resource>
+                <directory>${project.basedir}/target</directory>
+                <includes>
+                  <include>*.jar</include>
+                </includes>
+              </resource>
+            </resources>
+          </deployment>
+        </configuration>
+* Ajouter les configurations manquantes dans la configuration du pom.xml, notamment le port par défaut et changer le plan de service;
+
+         <configuration>
+          <schemaVersion>V2</schemaVersion>
+          <resourceGroup>EQ1-420-565-rg</resourceGroup>
+          <appName>EQ1-420-565-veille-technologique</appName>
+          <pricingTier>B1</pricingTier>
+		<appSettings>
+			<property>
+				<name>JAVA_OPTS</name>
+				<value>-Dserver.port=80</value>
+			</property>
+		</appSettings>
+          <region>westeurope</region>
+          <runtime>
+            <os>linux</os>
+            <javaVersion>java11</javaVersion>
+            <webContainer>java11</webContainer>
+          </runtime>
+          <deployment>
+            <resources>
+              <resource>
+                <directory>${project.basedir}/target</directory>
+                <includes>
+                  <include>*.jar</include>
+                </includes>
+              </resource>
+            </resources>
+          </deployment>
+        </configuration>
+ 
+
+Pour déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**, mais par défaut azure ne sais pas dans quelle compte nous referons. Il faut installer le Azure CLI afin de se connecter à notre compte car sinon il nous retourne une exception.
+
+* Installer Azure CLI https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest;
+*
