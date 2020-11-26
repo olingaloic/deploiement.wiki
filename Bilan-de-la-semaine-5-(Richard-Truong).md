@@ -12,6 +12,7 @@ Afin de commencer sur Azure, il faut avoir accès au portal d'azure (https://por
 * Sélectionner plan basique (Gratuit);
 
 **Source :** https://azure.microsoft.com/en-ca/
+
 ### Bloquant : aucun
 
 ### Création de Azure Web App (23 novembre 2020)
@@ -33,7 +34,7 @@ Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud av
 
 Variable d'environnement dans configuration
 Scale up permet de changer la capacité de la mémoire de notre machine
-Journaux (Log stream) par défaut désactiver il faut l'activité dans les options App Service Logs
+Journaux (Flux de journaux) par défaut désactiver il faut l'activité dans les options App Service Logs
 IAM
 
 **Gestion des coûts :**
@@ -47,9 +48,11 @@ Kudu console ?
 logs ssh
 Peu importe on déploie un fichier .jar ou un fichier .war en réalité on déploie un docker container
 
+**Source :** [C'est quoi Azure Web App](https://docs.microsoft.com/en-us/azure/app-service/overview)
+
 **Source :** [Plan de service - coûts](https://medium.com/@zaab_it/azure-app-service-plan-tiers-f07d5e22297a)
 
-**Bloquant :** Aucun.
+### Bloquant : aucun
 
 ### Déployer Spring Boot sur Azure Web App (25 novembre 2020)
 
@@ -88,7 +91,7 @@ Peu importe on déploie un fichier .jar ou un fichier .war en réalité on dépl
             </resources>
           </deployment>
         </configuration>
-* Ajouter les configurations manquantes dans la configuration du pom.xml, notamment le port par défaut et changer le plan de service;
+* Ajouter les configurations manquantes dans la configuration du pom.xml, notamment le port par défaut et changer le plan de service, le appName va déterminer le nom du site URL;
 
          <configuration>
           <schemaVersion>V2</schemaVersion>
@@ -132,7 +135,29 @@ echo  "C:\Program Files (x86)\Microsoft SDKs\Azure\CLI2\wbin\az.cmd" $1 $2 $3 $4
 * Créer le fichier .jar mvn clean install;
 * Déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**;
 
-**Bloquant :** installation Azure CLI sur Windows 10, Git Bash az non reconnu.
+### Bloquant : installation Azure CLI sur Windows 10, Git Bash az non reconnu.
 
+**Source :** [Déploiement Spring Boot dans Azure](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/spring-boot-starters-for-azure)
 
-Setup variable d'environnement https://docs.microsoft.com/en-us/azure/azure-app-configuration/quickstart-java-spring-app;
+### Déployer Spring Boot sur Azure Web App (26 novembre 2020)
+
+Nous voulons maintenant connecter notre application REACT de notre frontend avec notre application Spring Boot de notre backend.
+
+### Étapes : 
+
+* Aller changer l'url de l'api dans la component contants.js;
+* TO DO...
+
+### Bloquant : aucun
+
+### Setup variable d'environnement sur Azure Web App (26 novembre 2020)
+
+Nous voulons éviter de hardcoded nos liens url vers nos deux applications de frontend et de backend.
+
+### Étapes : 
+
+* TO DO
+
+### Bloquant : Non fonctionnel
+
+**Source :** [Variable d'environnement dans Spring Boot](https://docs.microsoft.com/en-us/azure/azure-app-configuration/quickstart-java-spring-app)
