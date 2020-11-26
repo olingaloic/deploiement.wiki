@@ -17,7 +17,7 @@ Afin de commencer sur Azure, il faut avoir accès au portal d'azure (https://por
 
 ### Création de Azure Web App (23 novembre 2020)
 
-Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud avec AWS et GCP, elle offre une centaines de services ce qui peut devenir difficile à savoir par où commencer c'est pour cette raison que j'ai décidé de prendre Azure Web App elle nous permet de déployer facilement divers application sur le cloud relativement facilement.
+Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud avec AWS et GCP, elle offre une centaines de services ce qui peut devenir difficile à savoir par où commencer c'est pour cette raison que j'ai décidé de prendre Azure Web App elle nous permet de déployer facilement divers application sur le cloud relativement facilement. Peu importe on déploie un fichier .jar ou un fichier .war en réalité on déploie un docker container
 
 ### Étapes : 
 
@@ -32,21 +32,13 @@ Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud av
 * Cliquer sur le bouton **Vérifier et créer**;
 * Copier le lien de l'application démo déployer https://azure-veille-technologique.azurewebsites.net;
 
-Variable d'environnement dans configuration
-Scale up permet de changer la capacité de la mémoire de notre machine
-Journaux (Flux de journaux) par défaut désactiver il faut l'activité dans les options App Service Logs
-IAM
+Journaux (Flux de journaux) par défaut désactiver il faut l'activité dans les options App Service Logs et mettre une rétention des journaux d'au moins un jour.
 
 **Gestion des coûts :**
 
 En générale l'optimisation des coûts consiste principalement les capabilités (features) + capacité (memory) = coût augmentant donc il est essentiel de choisir le bon plan de service qui nous convient. De plus, la région peut avoir un effet sur le coûts et les services disponible. Quand nous avons terminer nos testes ils faut fermer nos instances qui roule en arrière plan car la facturation se fait même lorsqu'aucun ressource est utiliser alors afin de minimiser les coûts grâce au Groupe de ressources se processus se fait très rapidement. Généralement, il est idéal de regarder la consommation de nos ressource quotidiennement en raison que notre application roule de façon continue. C'est dans la section abonnement qu'on voit toute nos ressources. Notre essaie gratuit avec crédit dure seulement 30 jours alors idéalement de laisser un buffer de 5 à 10 jours avant de tout. supprimer.
 
-Budgets alerts courriel
-
-Advance tools
-Kudu console ?
-logs ssh
-Peu importe on déploie un fichier .jar ou un fichier .war en réalité on déploie un docker container
+Aller dans Gestion des coûts + facturation => budgets afin de se mettre des limites avec des avertissements par courriel. De plus, une condition pourcentage du budget peut être mis en place.
 
 **Source :** [C'est quoi Azure Web App](https://docs.microsoft.com/en-us/azure/app-service/overview)
 
@@ -145,10 +137,18 @@ Nous voulons maintenant connecter notre application REACT de notre frontend avec
 
 ### Étapes : 
 
-* Aller changer l'url de l'api dans la component contants.js;
-* TO DO...
+* Aller changer l'url de l'api dans la component **contants.js**;
+* Entrer **npm run build**;
+* Aller dans **cd build/** où se trouve le fichier contenu **index.html**;
+* Créer un Azure html server avec la command **az webapp up --name frontend-eq1-420-565-veille-technologique --plan ServicePlan22dfffc5-344a-450e --resource-group EQ1-420-565-rg --location westeurope*;
+* Changer la configuration de plan de service de B1 vers P1v2; 
+* Faire un scale up pour permettre de changer la capacité de la mémoire de notre machine;
+* Changer l'url dans l'annotation @CrossOrigin dans les contrôleurs;
+* Redéployer l'application du backend vers Azure Web App; 
 
-### Bloquant : aucun
+Les plan, resource-group et location va dépendre de vos configuration dans Azure Web App.
+
+### Bloquant : quota sur limite sur les régions.
 
 ### Setup variable d'environnement sur Azure Web App (26 novembre 2020)
 
@@ -156,8 +156,8 @@ Nous voulons éviter de hardcoded nos liens url vers nos deux applications de fr
 
 ### Étapes : 
 
-* TO DO
+* TO DO...
 
-### Bloquant : Non fonctionnel
+### Bloquant : Non fonctionnel, tentative non réussite d'implémenter les variables d'environnement.
 
 **Source :** [Variable d'environnement dans Spring Boot](https://docs.microsoft.com/en-us/azure/azure-app-configuration/quickstart-java-spring-app)
