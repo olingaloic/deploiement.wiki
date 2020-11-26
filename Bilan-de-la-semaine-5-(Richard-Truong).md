@@ -29,11 +29,11 @@ Pourquoi Azure Web App ? Azure est l'une des leaders dans le domaine du cloud av
 * Sélectionner la région **West Europe**; 
 * Choisir le B1 dans le **Plan App Service** qui nous convient le plus;
 * Cliquer sur le bouton **Vérifier et créer**;
-* Copier le lien de l'application démo déployer;
+* Copier le lien de l'application démo déployer https://azure-veille-technologique.azurewebsites.net;
 
 Variable d'environnement dans configuration
 Scale up permet de changer la capacité de la mémoire de notre machine
-logs (Log stream) par défaut désactiver il faut l'activité dans les options App Service Logs
+Journaux (Log stream) par défaut désactiver il faut l'activité dans les options App Service Logs
 IAM
 
 **Gestion des coûts :**
@@ -46,6 +46,10 @@ Advance tools
 Kudu console ?
 logs ssh
 Peu importe on déploie un fichier .jar ou un fichier .war en réalité on déploie un docker container
+
+**Source :** [Plan de service - coûts](https://medium.com/@zaab_it/azure-app-service-plan-tiers-f07d5e22297a)
+
+**Bloquant :** Aucun.
 
 ### Déployer Spring Boot sur Azure Web App (25 novembre 2020)
 
@@ -118,5 +122,17 @@ Peu importe on déploie un fichier .jar ou un fichier .war en réalité on dépl
 
 Pour déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**, mais par défaut azure ne sais pas dans quelle compte nous referons. Il faut installer le Azure CLI afin de se connecter à notre compte car sinon il nous retourne une exception.
 
-* Installer Azure CLI https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest;
-*
+* Installer Azure CLI https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest pour nous ça va être sur windows;
+* Ouvrir un command prompt en tant qu'Administrateur;
+
+echo  "C:\Program Files (x86)\Microsoft SDKs\Azure\CLI2\wbin\az.cmd" $1 $2 $3 $4 $5 $6 $7 $8 $9 ${10} ${11} ${12} ${13} ${14} ${15} > "%SYSTEMROOT%\az"
+* Tester la version avec **az --version**;
+* Entrer la commande az login;
+* Connecter au compte Azure à partir du navigateur qui va s'ouvrir;
+* Créer le fichier .jar mvn clean install;
+* Déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**;
+
+**Bloquant :** installation Azure CLI sur Windows 10, Git Bash az non reconnu.
+
+
+Setup variable d'environnement https://docs.microsoft.com/en-us/azure/azure-app-configuration/quickstart-java-spring-app;
