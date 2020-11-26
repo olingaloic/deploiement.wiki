@@ -148,7 +148,7 @@ Nous voulons maintenant connecter notre application REACT de notre frontend avec
 
 Les plan, resource-group et location va dépendre de vos configuration dans Azure Web App.
 
-### Bloquant : quota sur limite sur les régions.
+### Bloquant : quota sur limite sur les régions et **Container didn't respond to HTTP pings on port: 8080, failing site start. Azure Linux web service**
 
 ### Setup variable d'environnement sur Azure Web App (26 novembre 2020)
 
