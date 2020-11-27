@@ -122,7 +122,7 @@ Pour déployer notre Azure app il faut simplement entrer la commande **mvn azure
 
 echo  "C:\Program Files (x86)\Microsoft SDKs\Azure\CLI2\wbin\az.cmd" $1 $2 $3 $4 $5 $6 $7 $8 $9 ${10} ${11} ${12} ${13} ${14} ${15} > "%SYSTEMROOT%\az"
 * Tester la version avec **az --version**;
-* Entrer la commande az login;
+* Entrer la commande **az login**;
 * Connecter au compte Azure à partir du navigateur qui va s'ouvrir;
 * Créer le fichier .jar mvn clean install;
 * Déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**;
