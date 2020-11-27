@@ -124,7 +124,7 @@ echo  "C:\Program Files (x86)\Microsoft SDKs\Azure\CLI2\wbin\az.cmd" $1 $2 $3 $4
 * Tester la version avec **az --version**;
 * Entrer la commande **az login**;
 * Connecter au compte Azure à partir du navigateur qui va s'ouvrir;
-* Créer le fichier .jar mvn clean install;
+* Créer le fichier .jar **mvn clean install**;
 * Déployer notre Azure app il faut simplement entrer la commande **mvn azure-webapp:deploy**;
 
 ### Bloquant : installation Azure CLI sur Windows 10, Git Bash az non reconnu.
