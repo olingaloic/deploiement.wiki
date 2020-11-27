@@ -30,3 +30,5 @@
 **Semaine 5 (Azure)**
 
 * [Bilan de la semaine 5 (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-5-(Richard-Truong))
+* [Bilan de la semaine 5 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-5-(Loic-Olinga))
+
