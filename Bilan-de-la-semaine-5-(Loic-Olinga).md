@@ -1,12 +1,12 @@
 ### Invitation [26 novembre 2020]
 
-Afin de commencer sur Azure, il faut avoir accès au portal d'azure (https://portal.azure.com) en créant un compte Azure. Après la création du compte essai gratuit, nous aurons 12 mois d'essai gratuit avec 260 crédit à utiliser durant cette période.
+Afin de commencer sur Azure, il faut avoir accès au portal d'Azure (https://portal.azure.com) en créant un compte Azure. Après la création du compte essai gratuit, nous aurons 12 mois d'essai gratuit avec 260 crédit à utiliser durant cette période.
 
-Richard a créé son compte Azure et m'a invitee (avec l'adresse email de mon Cegep) dans son repertoire pour que je puisse acceder aux (futures) applications deployees. 
+Richard a créé son compte Azure et m'a invité (avec l'adresse email de mon Cégep) dans son répertoire pour que je puisse accéder aux (futures) applications déployées. 
 
-Le processus n'etait pas tres intuitif car il fallait que j'aille sur boite mail liee a unique compte Microsoft (celui de Cegep) pour accepter l'invitation de mon coequipier.
+Le processus n’était pas très intuitif car il fallait que j'aille sur boite mail liée a unique compte Microsoft (celui de Cégep) pour accepter l'invitation de mon coéquipier.
 
-Ensuite il fallait que je confirme mon identite avec un code QR via l'application mobile _Microsoft Authentificator_.
+Ensuite il fallait que je confirme mon identité avec un code QR via l'application mobile _Microsoft Authentificator_.
 
 ### Déployer Spring Boot sur Azure Web App [26 novembre 2020]
 
