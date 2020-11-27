@@ -94,35 +94,3 @@ echo  "C:\Program Files (x86)\Microsoft SDKs\Azure\CLI2\wbin\az.cmd" $1 $2 $3 $4
 ### Bloquant : installation Azure CLI sur Windows 10, Git Bash az non reconnu.
 
 **Source :** [Déploiement Spring Boot dans Azure](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/spring-boot-starters-for-azure)
-
-### Déployer Spring Boot sur Azure Web App (26 novembre 2020)
-
-Nous voulons maintenant connecter notre application REACT de notre frontend avec notre application Spring Boot de notre backend.
-
-### Étapes : 
-
-* Aller changer l'url de l'api dans la component **contants.js**;
-* Entrer **npm run build**;
-* Aller dans **cd build/** où se trouve le fichier contenu **index.html**;
-* Créer un Azure html server avec la command **az webapp up --name frontend-eq1-420-565-veille-technologique --plan ServicePlan22dfffc5-344a-450e --resource-group EQ1-420-565-rg --location westeurope*;
-* Changer la configuration de plan de service de B1 vers P1v2; 
-* Faire un scale up pour permettre de changer la capacité de la mémoire de notre machine;
-* Changer l'url dans l'annotation @CrossOrigin dans les contrôleurs;
-* Redéployer l'application du backend vers Azure Web App; 
-
-Les plan, resource-group et location va dépendre de vos configuration dans Azure Web App.
-
-### Bloquant : quota sur limite sur les régions et **Container didn't respond to HTTP pings on port: 8080, failing site start.**
-
-### Setup variable d'environnement sur Azure Web App (26 novembre 2020)
-
-Nous voulons éviter de hardcoded nos liens url vers nos deux applications de frontend et de backend.
-
-### Étapes : 
-
-* TO DO...
-
-### Bloquant : Non fonctionnel, tentative non réussite d'implémenter les variables d'environnement.
-
-**Source :** [Variable d'environnement dans Spring Boot](https://docs.microsoft.com/en-us/azure/azure-app-configuration/quickstart-java-spring-app)
-
