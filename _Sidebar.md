@@ -32,3 +32,7 @@
 * [Bilan de la semaine 5 (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-5-(Richard-Truong))
 * [Bilan de la semaine 5 (Loic Olinga)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-5-(Loic-Olinga))
 
+**Semaine 6 (GCP / Azure)**
+
+* [Bilan de la semaine 5 (Richard Truong)](https://github.com/olingaloic/deploiement/wiki/Bilan-de-la-semaine-6-(Richard-Truong))
+
