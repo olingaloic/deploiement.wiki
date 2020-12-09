@@ -108,6 +108,14 @@ En roulant notre fichier .jar, on réalise qu'on à seulement accès au mapping 
     }
 
 
-Solution : [Correction erreur 404 - history fall back](https://medium.com/@steve.mu.dev/implement-history-fall-back-in-spring-boot-dd7636f75dea)
+Source : [Correction erreur 404 - history fall back](https://medium.com/@steve.mu.dev/implement-history-fall-back-in-spring-boot-dd7636f75dea)
 
 ### Bloquant : aucun
+
+### [10 décembre] Déploiement sur Azure Web App (Richard Truong)
+
+Voir semiane 5 pour les procédures de déploiement sur Azure Web App.
+
+### Bloquant : Azure CLi non fonctionnel en raison d'un bug, Azure CLI ne reconnait pas mon abonnement de mon compte malgré qu'il est actif.
+
+Solution : utilise la commande shell d'Azure portail afin de faire un git clone du projet afin de le déployer.
