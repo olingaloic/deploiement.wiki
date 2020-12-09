@@ -85,3 +85,4 @@ Cela garantira que le serveur Web situé au port 3000 envoie par proxy toutes le
 
 Source : [Créer un fichier .jar pour REACT et Spring Boot](https://medium.com/@mukundmadhav/build-and-deploy-react-app-with-spring-boot-and-mysql-6f888eb0c600)
 
+Solution : https://medium.com/@steve.mu.dev/implement-history-fall-back-in-spring-boot-dd7636f75dea
