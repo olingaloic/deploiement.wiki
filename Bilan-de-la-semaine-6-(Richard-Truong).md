@@ -85,4 +85,29 @@ Cela garantira que le serveur Web situé au port 3000 envoie par proxy toutes le
 
 Source : [Créer un fichier .jar pour REACT et Spring Boot](https://medium.com/@mukundmadhav/build-and-deploy-react-app-with-spring-boot-and-mysql-6f888eb0c600)
 
-Solution : https://medium.com/@steve.mu.dev/implement-history-fall-back-in-spring-boot-dd7636f75dea
+### [9 décembre] Correction erreur 404 - history fall back (Richard Truong)
+
+En roulant notre fichier .jar, on réalise qu'on à seulement accès au mapping de l'index.html et lorsqu'on essaie d'aller sur nos autres pages nous avons une erreur 404 (Not found). La raison se trouve que Spring essaie de trouver le fichier html qui correspond à l'adresse url (Endpoint) et bien évidemment ce dernier n'existe pas. Il faut donc dire à Spring alors faire une redirection vers le fichier index.html lorsqu'on tombe sur nos url qui commence par /api.
+
+**Étapes :**
+* Enlever les annotations **@CrossOrigins** où on hard code notre url vers notre frontend;
+* Ajouter /api devant tous nos mappings dans nos contrôleurs;
+* Implémenter le fichier WebMvcConfigurerAdapter;
+
+@Configuration
+
+
+    @Override
+    public void addViewControllers(ViewControllerRegistry registry) {
+
+        registry.addViewController("/").setViewName("forward:/index.html");
+
+        registry.addViewController("/{x:[\\w\\-]+}").setViewName("forward:/index.html");
+
+        registry.addViewController("/{x:^(?!api$).*$}/**/{y:[\\w\\-]+}").setViewName("forward:/index.html");
+    }
+
+
+Solution : [Correction erreur 404 - history fall back](https://medium.com/@steve.mu.dev/implement-history-fall-back-in-spring-boot-dd7636f75dea)
+
+### Bloquant : aucun
