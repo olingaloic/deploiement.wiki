@@ -81,6 +81,6 @@ Cela garantira que le serveur Web situé au port 3000 envoie par proxy toutes le
 * Entrer la commande java -jar target/EQ1-420-565-0.0.1-SNAPSHOT.jar;
 * Aller dans l'url http://localhost:8080;
 
-### Bloquant : ERREUR 404 - get
+### Bloquant : ERREUR 404 - Spring Boot semble confondre l'url au port 8080 avec des requêtes GET dans le backend.
 
 
