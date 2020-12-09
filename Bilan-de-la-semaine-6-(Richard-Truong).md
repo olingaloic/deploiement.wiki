@@ -83,4 +83,5 @@ Cela garantira que le serveur Web situé au port 3000 envoie par proxy toutes le
 
 ### Bloquant : ERREUR 404 - Spring Boot semble confondre l'url au port 8080 avec des requêtes GET dans le backend.
 
+Source : [Créer un fichier .jar pour REACT et Spring Boot](https://medium.com/@mukundmadhav/build-and-deploy-react-app-with-spring-boot-and-mysql-6f888eb0c600)
 
