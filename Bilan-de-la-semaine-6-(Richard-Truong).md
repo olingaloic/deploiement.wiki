@@ -55,7 +55,7 @@ Cela garantira que le serveur Web situé au port 3000 envoie par proxy toutes le
 			</plugin>
 
 
-* Copier les configurations dans pom.xml afin d'automatiser la génération du Build;
+* Copier les configurations dans pom.xml afin d'automatiser la copie du Build dans target;
 
 
             <plugin>
